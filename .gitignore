@@ -1,8 +1,10 @@
 .states
 .web
 assets/external/
+alembic/__pycache__/
 # Base de datos SQLite (muy importante)
 *.db
+*.db-journal
 *.sqlite3
 
 # Entorno virtual de Python
@@ -10,7 +12,7 @@ venv/
 
 # Archivos de compilación de Reflex y Frontend
 .web/
-assets/
+.reflex/
 
 # Configuración local y caché
 __pycache__/

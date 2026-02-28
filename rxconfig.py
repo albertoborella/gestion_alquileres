@@ -7,11 +7,9 @@ import app.models
 basedir = os.path.abspath(os.path.dirname(__file__))
 load_dotenv(os.path.join(basedir, ".env"))
 
-db_url = os.getenv("DATABASE_URL")
+db_url = os.getenv("DATABASE_URL", "sqlite:///alquileres.db")
 
-# Verificación rápida (solo para debug, después podés borrar el print)
-if not db_url:
-    print("⚠️ Error: No se pudo cargar DATABASE_URL del archivo .env")
+print(f"🚀 Conectado a la base de datos: {db_url}")
 
 config = rx.Config(
     app_name="app",
